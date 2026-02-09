@@ -1,0 +1,39 @@
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 200;
+}
+
+.modal__content {
+  width: 80%;
+  max-width: 900px;
+  background: #111;
+  padding: 20px;
+  color: white;
+  position: relative;
+}
+
+.modal__content iframe,
+.modal__content img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+
+.modal__close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: red;
+  color: white;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+}
